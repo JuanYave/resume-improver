@@ -66,7 +66,7 @@ export default function Home() {
     language: 'es',
     region: 'latam_mx',
     provider: 'gemini',
-    model: 'gemini-2.5-flash',
+    model: 'gemini-3.1-flash',
     provider_api_key: null,
     target_role: null,
     job_description: null,

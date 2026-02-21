@@ -39,7 +39,7 @@
 #### README.md ✅
 - **Status:** Up-to-date
 - **Verified sections:**
-  - ✅ Tech stack badges (Next.js 14, TypeScript 5.4, Tailwind 3.4, OpenAI GPT-4)
+  - ✅ Tech stack badges (Next.js 14, TypeScript 5.4, Tailwind 3.4, OpenAI GPT-5.2)
   - ✅ Key features list (11 perspectives, bilingual, regional formats)
   - ✅ Installation instructions (npm install, .env setup)
   - ✅ Test cases (3 scenarios documented)
@@ -231,11 +231,11 @@
 
 **Documented:**
 - `OPENAI_API_KEY` (required)
-- `OPENAI_MODEL` (optional, default: gpt-4-turbo-preview)
+- `OPENAI_MODEL` (optional, default: gpt-5.2)
 
 **Implementation:**
 - ✅ Line 21 in `route.ts`: `apiKey: process.env.OPENAI_API_KEY`
-- ✅ Line 149 in `route.ts`: `model: process.env.OPENAI_MODEL || 'gpt-4-turbo-preview'`
+- ✅ Line 149 in `route.ts`: `model: process.env.OPENAI_MODEL || 'gpt-5.2'`
 
 **Status:** ✅ Matches documentation
 

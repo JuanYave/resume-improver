@@ -375,7 +375,7 @@ export default function ResultsDisplay({ result, resumeText, provider, model, ap
           improved_resume_markdown: rewriteMarkdown,
           language: result.meta.language,
           provider: 'gemini', // Use Gemini for faster/cheaper response
-          model: 'gemini-2.5-flash',
+          model: 'gemini-3.1-flash',
         }),
       });
 
