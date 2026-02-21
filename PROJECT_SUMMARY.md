@@ -182,7 +182,7 @@ See **QUICKSTART.md** for detailed test instructions with expected outcomes.
 | Next.js 14 | Modern React framework, serverless API routes, easy deployment |
 | TypeScript | Type safety for complex JSON schemas |
 | Tailwind CSS | Rapid UI development, utility-first styling |
-| OpenAI GPT-4 | Best quality for nuanced feedback (can switch to GPT-3.5 for cost) |
+| OpenAI GPT-5.2 | Best quality for nuanced feedback (can switch to GPT-5.2 Mini for cost) |
 | No database | Stateless design, privacy-preserving |
 | Vercel hosting | Free tier, zero config deployment, edge functions |
 
@@ -224,16 +224,16 @@ See **QUICKSTART.md** for detailed test instructions with expected outcomes.
 
 ## 💰 Cost Analysis
 
-### Current Setup (GPT-4 Turbo)
+### Current Setup (GPT-5.2)
 - **Per analysis:** $0.15-0.25
 - **100 users:** $15-25
 - **1,000 users:** $150-250
 - **10,000 users:** $1,500-2,500
 
 ### Cost Optimization Options
-1. **Use GPT-3.5 Turbo:** 80% cheaper (~$0.03-0.05 per analysis)
+1. **Use GPT-5.2 Mini:** 80% cheaper (~$0.03-0.05 per analysis)
 2. **Implement caching:** Save 40-60% on repeat analyses
-3. **Tiered model selection:** GPT-3.5 for quick scans, GPT-4 for deep analysis
+3. **Tiered model selection:** GPT-5.2 Mini for quick scans, GPT-5.2 for deep analysis
 4. **Batch processing:** Group requests to optimize token usage
 
 ---
@@ -301,7 +301,7 @@ See **QUICKSTART.md** for detailed test instructions with expected outcomes.
 
 ### Technical
 - ✅ Built full-stack Next.js app from scratch in <2 hours
-- ✅ Integrated OpenAI GPT-4 with custom prompt
+- ✅ Integrated OpenAI GPT-5.2 with custom prompt
 - ✅ Implemented complex TypeScript types for nested JSON
 - ✅ Created responsive UI with Tailwind CSS
 - ✅ Set up multi-platform deployment configs

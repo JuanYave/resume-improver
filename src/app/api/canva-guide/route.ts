@@ -88,7 +88,7 @@ export async function POST(req: NextRequest) {
     }
 
     const provider = input.provider;
-    const modelId = input.model || (provider === 'gemini' ? 'gemini-2.5-flash' : 'gpt-4o-mini');
+    const modelId = input.model || (provider === 'gemini' ? 'gemini-3.1-flash' : 'gpt-5.2-mini');
     const apiKey =
       input.provider_api_key ??
       (provider === 'openai' ? process.env.OPENAI_API_KEY : process.env.GEMINI_API_KEY) ??

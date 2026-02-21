@@ -29,7 +29,7 @@ This guide covers deploying the Resume Analyzer to various hosting platforms.
 3. **Add Environment Variables:**
    - In the import screen, expand "Environment Variables"
    - Add: `OPENAI_API_KEY` = `sk-your-actual-key`
-   - Optionally add: `OPENAI_MODEL` = `gpt-4-turbo-preview`
+   - Optionally add: `OPENAI_MODEL` = `gpt-5.2`
 
 4. **Deploy:**
    - Click "Deploy"
@@ -232,7 +232,7 @@ All platforms require these environment variables:
 | Variable | Required | Description | Example |
 |----------|----------|-------------|---------|
 | `OPENAI_API_KEY` | Yes | OpenAI API key | `sk-proj-xxx...` |
-| `OPENAI_MODEL` | No | Model to use | `gpt-4-turbo-preview` |
+| `OPENAI_MODEL` | No | Model to use | `gpt-5.2` |
 | `NODE_ENV` | Auto | Environment | `production` |
 
 ---
@@ -272,14 +272,14 @@ Before deploying to production:
 
 Update `.env`:
 ```bash
-# GPT-3.5 Turbo (80% cheaper)
-OPENAI_MODEL=gpt-3.5-turbo
+# GPT-5.2 Mini (80% cheaper)
+OPENAI_MODEL=gpt-5.2-mini
 
-# GPT-4 Turbo (balanced)
-OPENAI_MODEL=gpt-4-turbo-preview
+# GPT-5.2 (balanced)
+OPENAI_MODEL=gpt-5.2
 
-# GPT-4 (most expensive but best quality)
-OPENAI_MODEL=gpt-4
+# GPT-5.2 Pro (most expensive but best quality)
+OPENAI_MODEL=gpt-5.2-pro
 ```
 
 ### Implement Caching

@@ -5,7 +5,7 @@ A lightweight, AI-powered web application that analyzes résumés/CVs and provid
 ![Tech Stack](https://img.shields.io/badge/Next.js-14-black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.4-blue)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-3.4-38bdf8)
-![OpenAI](https://img.shields.io/badge/OpenAI-GPT--4-412991)
+![OpenAI](https://img.shields.io/badge/OpenAI-GPT--5.2-412991)
 
 ## ✨ Key Features
 
@@ -165,7 +165,7 @@ src/
 ### Environment Variables
 
 - `OPENAI_API_KEY`: Your OpenAI API key (required)
-- `OPENAI_MODEL`: Model to use (default: `gpt-4-turbo-preview`)
+- `OPENAI_MODEL`: Model to use (default: `gpt-5.2`)
 - `ANALYZER_SHOW_DIAGNOSTIC_SCORES`: `true|false` flag to include diagnostic scoring in analysis prompts and results display (default `true`)
 
 ### Constraints
@@ -181,8 +181,8 @@ src/
 **Per Analysis:**
 - Input tokens: ~2,000-3,000
 - Output tokens: ~3,000-4,000
-- **OpenAI GPT-4**: ~$0.15-0.25 per analysis
-- **Anthropic Claude**: ~$0.10-0.20 per analysis
+- **OpenAI GPT-5.2**: ~$0.15-0.25 per analysis
+- **Anthropic Claude 4.6**: ~$0.10-0.20 per analysis
 
 **Pilot Budget:**
 - 100 analyses: $15-25
@@ -266,7 +266,7 @@ const anthropic = new Anthropic({
 });
 
 const message = await anthropic.messages.create({
-  model: 'claude-3-sonnet-20240229',
+  model: 'claude-4.6-sonnet',
   max_tokens: 4000,
   messages: [{ role: 'user', content: userMessage }],
   system: SYSTEM_PROMPT,
@@ -311,7 +311,7 @@ MIT License - see LICENSE file for details
 ## 🙏 Acknowledgments
 
 - Built with Next.js, TypeScript, and Tailwind CSS
-- Powered by OpenAI GPT-4
+- Powered by OpenAI GPT-5.2
 - Icons by Lucide React
 - Markdown rendering by markdown-to-jsx
 

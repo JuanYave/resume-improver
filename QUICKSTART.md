@@ -32,7 +32,7 @@ cp .env.example .env
 Your `.env` file should look like:
 ```
 OPENAI_API_KEY=sk-proj-xxxxxxxxxxxxx
-OPENAI_MODEL=gpt-4-turbo-preview
+OPENAI_MODEL=gpt-5.2
 ```
 
 ### Step 3: Start Development Server
@@ -167,7 +167,7 @@ Monitor these metrics during testing:
 - Restart dev server: `npm run dev`
 
 ### Error: "Model not found"
-- Change model in `.env`: `OPENAI_MODEL=gpt-3.5-turbo` (cheaper alternative)
+- Change model in `.env`: `OPENAI_MODEL=gpt-5.2-mini` (cheaper alternative)
 
 ### Empty Response
 - Check OpenAI dashboard for rate limits
@@ -194,7 +194,7 @@ Once tests pass:
    ```
 
 2. **Optimize Costs:**
-   - Use `gpt-3.5-turbo` for cheaper analysis ($0.03-0.05 per request)
+   - Use `gpt-5.2-mini` for cheaper analysis ($0.03-0.05 per request)
    - Cache responses for identical inputs
    - Add request deduplication
 

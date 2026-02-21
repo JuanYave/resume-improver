@@ -76,31 +76,31 @@ const PROVIDERS: ProviderOption[] = [
   {
     value: 'gemini',
     label: 'Google Gemini',
-    description: 'Gemini 2.5 Flash/Pro con salida estructurada JSON',
+    description: 'Gemini 3.1 Flash/Pro con salida estructurada JSON',
   },
   {
     value: 'openai',
     label: 'OpenAI',
-    description: 'GPT-4o Mini',
+    description: 'GPT-5.2 Mini',
   },
 ];
 
 const MODEL_OPTIONS: ModelOption[] = [
   {
-    value: 'gpt-4o-mini',
-    label: 'GPT-4o Mini (OpenAI)',
+    value: 'gpt-5.2-mini',
+    label: 'GPT-5.2 Mini (OpenAI)',
     provider: 'openai',
-    description: 'Modelo beta más reciente con API Responses',
+    description: 'Modelo más reciente con capacidades agentic',
   },
   {
-    value: 'gemini-2.5-flash',
-    label: 'Gemini 2.5 Flash (Google)',
+    value: 'gemini-3.1-flash',
+    label: 'Gemini 3.1 Flash (Google)',
     provider: 'gemini',
-    description: 'Respuestas rápidas con fidelidad JSON',
+    description: 'Respuestas ultra rápidas con razonamiento avanzado',
   },
   // {
-  //   value: 'gemini-2.0-pro-latest',
-  //   label: 'Gemini 2.0 Pro (Google)',
+  //   value: 'gemini-3.1-pro',
+  //   label: 'Gemini 3.1 Pro (Google)',
   //   provider: 'gemini',
   //   description: 'Highest quality Gemini model',
   // },
